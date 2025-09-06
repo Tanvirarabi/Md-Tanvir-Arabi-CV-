@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD TANVIR ARABI - Professional CV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(to right, #e0e7ff, #d1e0ff);
+            color: #1f2937;
+        }
+        
+        .cv-container {
+            max-width: 1000px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        
+        .header-bg {
+            background: linear-gradient(120deg, #1e3a8a 0%, #011027 100%);
+        }
+        
+        .section-title {
+            position: relative;
+            padding-left: 1.2rem;
+            font-weight: 700;
+            color: #060607;
+        }
+        
+        .section-title::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            height: 70%;
+            width: 5px;
+            background: #0a2043;
+            border-radius: 3px;
+        }
+        
+        .h3-bg {
+            background: linear-gradient(90deg, #050f20 0%, #08338e 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            display: inline-block;
+        }
+        
+        .project-card {
+            transition: all 0.3s ease;
+            border-left: 3px solid #03132c;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        
+        .skill-pill {
+            transition: all 0.3s ease;
+        }
+        
+        .skill-pill:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .print-button {
+            transition: all 0.3s ease;
+        }
+        
+        .print-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        .photo-container {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .photo-container:hover {
+            transform: scale(1.02);
+        }
+        
+        #photoUpload {
+            display: none;
+        }
+        
+        .photo-overlay {
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .photo-container:hover .photo-overlay {
+            opacity: 1;
+        }
+        
+        @media print {
+            .no-print {
+                display: none;
+            }
+            body {
+                background-color: white;
+            }
+            .cv-container {
+                box-shadow: none;
+                margin: 0;
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen py-8 px-4">
+    <div class="cv-container mx-auto bg-white rounded-lg overflow-hidden">
+        <!-- Header Section -->
+        <header class="header-bg text-white p-8">
+            <div class="flex flex-col md:flex-row justify-between items-start">
+                <div class="md:w-2/3">
+                    <h1 class="text-4xl font-bold">MD TANVIR ARABI</h1>
+                    <p class="mt-2 text-blue-100 text-lg">Hello i'm a Computer Science & Engineering Student</p>
+                   
+                </div>
+                
+                <!-- Photo Upload Section -->
+                <div class="mt-6 md:mt-0">
+                    <label for="photoUpload">
+                        <div class="photo-container w-32 h-32 bg-blue-200 rounded-full overflow-hidden border-4 border-white shadow-lg flex items-center justify-center relative">
+                            <img id="previewPhoto" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 24 24' fill='none' stroke='%233b82f6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2'%3E%3C/path%3E%3Ccircle cx='12' cy='7' r='4'%3E%3C/circle%3E%3C/svg%3E" class="w-full h-full object-cover">
+                            <div class="photo-overlay absolute inset-0 bg-blue-600 bg-opacity-70 flex items-center justify-center">
+                                <span class="text-white text-xs text-center font-medium">Click to Upload<br>Professional Photo</span>
+                            </div>
+                        </div>
+                    </label>
+                    <input type="file" id="photoUpload" accept="image/*">
+                    
+                </div>
+            </div>
+            
+            <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div class="flex items-center">
+                    <i class="fas fa-map-marker-alt mr-3 text-blue-200"></i>
+                    <span>Block C, Road-8, Plot-193, Bashundhara/RA, Dhaka:1229, Bangladesh</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-phone mr-3 text-blue-200"></i>
+                    <span>+8801784193946</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-envelope mr-3 text-blue-200"></i>
+                    <span>tanvirarabi8@gmail.com</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="p-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Left Column -->
+            <div class="lg:col-span-2">
+                <!-- Professional Summary -->
+                <section class="mb-8">
+                    <h2 class="text-xl font-bold section-title mb-4">PROFESSIONAL SUMMARY</h2>
+                    <p class="text-gray-700 leading-relaxed">
+                        A dedicated and detail-oriented Computer Science student with a strong foundation in technical concepts and a proven ability to translate them into clear, engaging content. Seeking to leverage expertise in content writing, web development, and research analysis to contribute to innovative projects. A quick learner with a passion for problem-solving, competitive programming, and emerging technologies.
+                    </p>
+                </section>
+
+                <!-- Education -->
+                <section class="mb-8">
+                    <h2 class="text-xl font-bold section-title mb-4">EDUCATION</h2>
+                    <div class="mb-6">
+                        <h3 class="h3-bg">B.Sc. in Computer Science & Engineering</h3>
+                        <div class="flex justify-between items-start mb-2">
+                            <p class="text-gray-600 font-medium">American International University-Bangladesh (AIUB)</p>
+                            <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">2022-Present</span>
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <h3 class="h3-bg">Higher Secondary School Certificate (HSC)</h3>
+                        <div class="flex justify-between items-start mb-2">
+                            <p class="text-gray-600 font-medium">Cantonment Public School & College, Rangpur</p>
+                            <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">2018-2020</span>
+                        </div>
+                        <p class="text-gray-600">GPA: 5.00/5.00</p>
+                    </div>
+                    <div>
+                        <h3 class="h3-bg">Secondary School Certificate (SSC)</h3>
+                        <div class="flex justify-between items-start mb-2">
+                            <p class="text-gray-600 font-medium">Srijony High School, Joypurhat</p>
+                            <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">2016-2018</span>
+                        </div>
+                        <p class="text-gray-600">GPA: 5.00/5.00</p>
+                    </div>
+                </section>
+
+                <!-- Projects -->
+                <section class="mb-8">
+                    <h2 class="text-xl font-bold section-title mb-4">PROJECTS</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="project-card bg-gray-50 p-4 rounded-lg">
+                            <h3 class="font-semibold text-blue-700">Air Quality Index (AQI)</h3>
+                            <p class="text-sm text-gray-600 mt-2">Designed and built a system Based on HTML,CSS,Javascript,php,Mysql</p>
+                        </div>
+                        <div class="project-card bg-gray-50 p-4 rounded-lg">
+                            <h3 class="font-semibold text-blue-700">Online Hotel Booking & Management System</h3>
+                            <p class="text-sm text-gray-600 mt-2">Developed a full-stack web application for managing hotel reservations and operations(.net,Mysql).</p>
+                        </div>
+                        <div class="project-card bg-gray-50 p-4 rounded-lg">
+                            <h3 class="font-semibold text-blue-700">Machine Learning Project</h3>
+                            <p class="text-sm text-gray-600 mt-2">Dengue Risk Prediction Based on Python Programming.</p>
+                        </div>
+                        <div class="project-card bg-gray-50 p-4 rounded-lg">
+                            <h3 class="font-semibold text-blue-700">Sports League Management System</h3>
+                            <p class="text-sm text-gray-600 mt-2">Built a system to manage teams, fixtures, and results for sports leagues.</p>
+                        </div>
+                        <div class="project-card bg-gray-50 p-4 rounded-lg">
+                            <h3 class="font-semibold text-blue-700">DataScience Project</h3>
+                            <p class="text-sm text-gray-600 mt-2">Using R Languages</p>
+                        </div>
+                        <div class="project-card bg-gray-50 p-4 rounded-lg">
+                            <h3 class="font-semibold text-blue-700">Laundry System Management ADBMS</h3>
+                            <p class="text-sm text-gray-600 mt-2">Using (Oracle10g,PL/SQL,PostgreSql)</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Research Experience -->
+                <section class="mb-8">
+                    <h2 class="text-xl font-bold section-title mb-4">RESEARCH EXPERIENCE</h2>
+                    <div class="bg-blue-50 p-5 rounded-lg border border-blue-100">
+                        <h3 class="h3-bg">Mole Cancer Detection using Deep Learning & Image Processing</h3>
+                        <p class="text-sm text-gray-600 mt-2">Researching and developing a model to assist in the early detection of skin cancer.</p>
+                    </div>
+                    <div class="bg-blue-50 p-5 rounded-lg mt-4 border border-blue-100">
+                        <h3 class="h3-bg">Thesis Topic</h3>
+                        <p class="text-sm text-gray-600 mt-2">Scheduled: Aug 2025 – Present</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column -->
+            <div class="lg:col-span-1">
+                <!-- Skills -->
+                <section class="mb-8">
+                    <h2 class="text-xl font-bold section-title mb-4">TECHNICAL SKILLS</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="h3-bg">Web Development</h3>
+                            <p class="text-sm text-gray-600">Full-stack Development, UI/UX Design</p>
+                        </div>
+                        <div>
+                            <h3 class="h3-bg">Technical Writing</h3>
+                            <p class="text-sm text-gray-600">Blogs, Tutorials, Product Documentation</p>
+                        </div>
+                        <div>
+                            <h3 class="h3-bg">Programming & Concepts</h3>
+                            <p class="text-sm text-gray-600">OOP, Data Structures, Database Management</p>
+                        </div>
+                        <div>
+                            <h3 class="h3-bg">Analytical Skills</h3>
+                            <p class="text-sm text-gray-600">Data Analysis, Research Analysis</p>
+                        </div>
+                        <div>
+                            <h3 class="h3-bg">Languages</h3>
+                            <p class="text-sm text-gray-600">English (Intermediate), Bengali (Native)</p>
+                        </div>
+                        <div>
+                            <h3 class="h3-bg">Soft Skills</h3>
+                            <p class="text-sm text-gray-600">Public Speaking, Leadership, Problem Solving</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Technical Proficiencies -->
+                <section class="mb-8">
+                    <h2 class="text-xl font-bold section-title mb-4">TECHNICAL PROFICIENCIES</h2>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">HTML/CSS</span>
+                        <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">JavaScript</span>
+                        <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">PHP</span>
+                        <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">.NET</span>
+                        <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">MySQL</span>
+                        <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Python</span>
+                        <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">R</span>
+                        <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Oracle</span>
+                        <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">PostgreSQL</span>
+                        <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">PL/SQL</span>
+                    </div>
+                </section>
+
+                <!-- Achievements -->
+                <section class="mb-8">
+                    <h2 class="text-xl font-bold section-title mb-4">ACHIEVEMENTS & SCHOLARSHIPS</h2>
+                    <div class="space-y-4">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h3 class="font-semibold text-blue-700">India-Bangladesh Maitree Muktijoddha Sontan Scholarship</h3>
+                            <p class="text-sm text-gray-600">Based on HSC Results - 2021</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h3 class="font-semibold text-blue-700">India-Bangladesh Maitree Muktijoddha Sontan Scholarship</h3>
+                            <p class="text-sm text-gray-600">Based on SSC Results - 2019</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Extracurricular Activities -->
+                <section class="mb-8">
+                    <h2 class="text-xl font-bold section-title mb-4">EXTRACURRICULAR ACTIVITIES</h2>
+                    <div class="space-y-4">
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h3 class="h3-bg">Research Team Leader</h3>
+                            <p class="text-sm text-gray-600">AIUB | 2024 – Present</p>
+                            <p class="text-sm text-gray-600 mt-1">Lead a team in conducting technical research and project development.</p>
+                        </div>
+                        <!-- Removed Vice Captain Cricket section as requested -->
+                    </div>
+                </section>
+
+                <!-- Interests -->
+                <section>
+                    <h2 class="text-xl font-bold section-title mb-4">INTERESTS & PASSIONS</h2>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Competitive Programming</span>
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Problem-Solving</span>
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Public Speaking</span>
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Machine Learning</span>
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Data Science</span>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        
+    </div>
+
+    <!-- Print Button -->
+    <div class="fixed bottom-6 right-6 no-print">
+        <button onclick="window.print()" class="print-button bg-blue-600 hover:bg-blue-700 text-white px-5 py-3 rounded-full shadow-md flex items-center">
+            <i class="fas fa-print mr-2"></i> Print CV
+        </button>
+    </div>
+
+    <script>
+        // Photo upload functionality
+        document.getElementById('photoUpload').addEventListener('change', function(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    document.getElementById('previewPhoto').src = e.target.result;
+                }
+                reader.readAsDataURL(file);
+            }
+        });
+        
+        // Simple animation for elements when they come into view
+        document.addEventListener('DOMContentLoaded', function() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fadeIn');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            document.querySelectorAll('section').forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
